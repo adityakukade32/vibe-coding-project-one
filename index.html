@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snack Dash</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <div>
+          <h1>Snack Dash</h1>
+          <p>Catch treats, dodge the spicy surprises.</p>
+        </div>
+        <button id="soundButton" class="icon-button" type="button" aria-label="Toggle sound" title="Toggle sound">
+          <span aria-hidden="true">♪</span>
+        </button>
+      </header>
+
+      <section class="hud" aria-label="Game status">
+        <div>
+          <span>Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span>Combo</span>
+          <strong id="combo">x1</strong>
+        </div>
+        <div>
+          <span>Lives</span>
+          <strong id="lives">3</strong>
+        </div>
+        <div>
+          <span>Best</span>
+          <strong id="best">0</strong>
+        </div>
+      </section>
+
+      <section class="stage-wrap" aria-label="Snack Dash game area">
+        <canvas id="gameCanvas" width="900" height="560"></canvas>
+        <div id="overlay" class="overlay">
+          <h2 id="overlayTitle">Ready?</h2>
+          <p id="overlayText">Move the tray with arrow keys, A/D, or touch drag.</p>
+          <button id="startButton" type="button">Start</button>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Game controls">
+        <button id="leftButton" class="control-button" type="button" aria-label="Move left" title="Move left">
+          <span aria-hidden="true">&#8592;</span>
+        </button>
+        <button id="pauseButton" type="button">Pause</button>
+        <button id="rightButton" class="control-button" type="button" aria-label="Move right" title="Move right">
+          <span aria-hidden="true">&#8594;</span>
+        </button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
